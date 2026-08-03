@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Hub | Vinzz #Gahar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="https://files.catbox.moe/dbrcqm.mp4" type="video/mp4">
+    </video>
+
+    <div id="loader">
+        <div class="battery-loader">
+            <div class="battery-charge"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="profile card" style="border-radius: 40px; margin-bottom: 50px; background: rgba(10,12,16,0.9);">
+            <div class="avatar-container">
+                <img src="https://files.catbox.moe/p5yxx6.png" alt="VIinzz E-Wallet Profile">
+            </div>
+            <h1>VINZZ #GAHAR</h1>
+        </div>
+
+        <div class="card qris-wrapper">
+            <h2 class="card-title">Metode Instan: QRIS</h2>
+            <div class="qris-preview-frame" onclick="openQRIS()">
+                <img src="https://files.catbox.moe/1o80zl.png" alt="QRIS Code">
+            </div>
+            <button class="gold-btn" style="width: 100%;" onclick="openQRIS()">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M4 12V4a2 2 0 012-2h12a2 2 0 012 2v8m-16 0h16m-16 0v8a2 2 0 002 2h12a2 2 0 002-2v-8M12 12a1 1 0 100-2 1 1 0 000 2z"/></svg>
+                Tampilkan QR
+            </button>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title">Metode Manual: E-Wallet</h2>
+            
+            <div class="wallet-item">
+                <div class="wallet-logo">G</div>
+                <div class="wallet-content"><h3>GoPay</h3><p id="gopay">08980516558</p></div>
+                <button class="gold-btn btn-sm copy-btn" onclick="copyText('gopay', this)">
+                    <svg class="svg-icon copy-default-icon" viewBox="0 0 24 24"><path d="M8 7v-1a2 2 0 012-2h9a2 2 0 012 2v9a2 2 0 01-2 2h-1M13 10H5a2 2 0 00-2 2v9a2 2 0 002 2h8a2 2 0 002-2v-9a2 2 0 00-2-2z"/></svg>
+                    <svg class="svg-icon copy-done-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Salin</span>
+                </button>
+            </div>
+
+            <div class="wallet-item">
+                <div class="wallet-logo">D</div>
+                <div class="wallet-content"><h3>DANA</h3><p id="dana">083143395945</p></div>
+                <button class="gold-btn btn-sm copy-btn" onclick="copyText('dana', this)">
+                    <svg class="svg-icon copy-default-icon" viewBox="0 0 24 24"><path d="M8 7v-1a2 2 0 012-2h9a2 2 0 012 2v9a2 2 0 01-2 2h-1M13 10H5a2 2 0 00-2 2v9a2 2 0 002 2h8a2 2 0 002-2v-9a2 2 0 00-2-2z"/></svg>
+                    <svg class="svg-icon copy-done-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Salin</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="card info-guide">
+            <h2 class="card-title">Panduan & Informasi</h2>
+            <h3><svg class="svg-icon" style="width: 18px; margin-right: 8px; stroke: #999;" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>Langkah Pembayaran</h3>
+            <ol>
+                <li>Gunakan aplikasi e-wallet (DANA/GoPay) atau Mobile Banking Anda.</li>
+                <li>Pilih opsi 'Scan QRIS' untuk metode instan, atau 'Kirim/Transfer' untuk metode manual.</li>
+                <li>Masukkan nominal pembayaran dengan benar dan konfirmasi transaksi.</li>
+                <li>Ambil tangkapan layar (screenshot) bukti pembayaran Anda yang valid.</li>
+                <li>Kirimkan bukti tersebut kepada admin melalui chat/kontak resmi untuk validasi.</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title">Tentang Web</h2>
+            <p style="color: #bbb; font-size: 0.9rem; line-height: 1.6;">
+                Web ini dikembangkan secara eksklusif untuk <strong>Vinzz #Gahar</strong> sebagai sistem pembayaran digital yang efisien, aman, dan modern.
+            </p>
+        </div>
+
+        <div class="footer">
+            <a href="https://t.me/vinzz19vvip" target="_blank">
+                <svg class="telegram-icon" viewBox="0 0 24 24">
+                    <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.15L7.1 13.96l-3.88-1.21c-.84-.27-.85-.84.17-1.23l15.13-5.83c.7-.26 1.37.17 1.11 1.3l-2.57 12.11c-.19.91-.83 1.13-1.68.7L12 16.3l-2.27 2.18c-.26.26-.48.48-.99.48z"/>
+                </svg>
+                @vinzz19vvip
+            </a>
+        </div>
+    </div>
+
+    <div id="qrisModal" class="modal" onclick="closeQRIS()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeQRIS()">×</button>
+            <h3 class="modal-title">SCAN QRIS DI BAWAH</h3>
+            <div class="modal-divider"></div>
+            <p class="modal-nama">Atas Nama: <strong>Vinzz</strong></p>
+            <div class="qris-box">
+                <img id="qrisImg" src="https://files.catbox.moe/1o80zl.png" alt="QRIS Code">
+            </div>
+            <p class="modal-hint">Scan qris di atas dan jangan lupa upload bukti trx.</p>
+            <button class="gold-btn" style="width: 100%; margin-top: 10px;" onclick="downloadQRIS()">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                Download QRIS
+            </button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">Berhasil disalin!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
